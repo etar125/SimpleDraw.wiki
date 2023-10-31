@@ -9,7 +9,7 @@
 ![image](https://github.com/etar125/SimpleDraw/assets/116297277/d35e818c-4493-47b0-8c9c-207ee8692b8c)  
 Добавьте ссылку на библиотеку:  
 ![image](https://github.com/etar125/SimpleDraw/assets/116297277/e7753bf9-6ce2-4706-b5b4-04f2724077a1)
-![image](https://github.com/etar125/SimpleDraw/assets/116297277/c9121751-6da3-4211-9dc7-e0d9d39b213a)  
+![YQCzWFD9vM](https://github.com/etar125/SimpleDraw/assets/116297277/d670c937-c518-4366-80eb-0d538cbd1b69)  
 Присоедините её:
 ```cs
 using SimpleDraw.Drawing;
